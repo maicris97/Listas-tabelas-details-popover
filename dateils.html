@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Details</title>
+
+    <style>
+        body {
+            font-family: sans-serif;
+        }
+
+        details {
+            color: purple;
+            background-color: rgb(245, 245, 196);
+            margin-bottom: 1em;
+            padding: .5em;
+
+        }
+
+        details summary {
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        details[open] {
+            background-color: rgb(226, 226, 85);
+            color: black;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Curso Web Design</h1>
+    <details open>
+        <summary>Pré-requisitos</summary>
+        <p>Este curso requer conhecimentos básicos de Sistema Operacional.</p>
+    </details>
+
+    <details>
+        <summary>Carga horária</summary>
+        <p>180 horas.</p>
+    </details>
+
+</body>
+
+</html>
